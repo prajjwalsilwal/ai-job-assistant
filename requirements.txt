@@ -1,0 +1,27 @@
+# Core Framework
+streamlit>=1.28.0
+pandas>=1.5.0
+
+# Data Visualization
+plotly>=5.14.0
+
+# OpenAI API
+openai>=1.0.0
+
+# Document Processing
+python-docx>=0.8.11
+pdfplumber>=0.9.0
+PyPDF2>=3.0.0
+reportlab>=4.0.0
+
+# Gmail API
+google-api-python-client>=2.0.0
+google-auth-httplib2>=0.1.0
+google-auth-oauthlib>=1.0.0
+
+# HTML Parsing
+beautifulsoup4>=4.11.0
+
+# Environment Variables
+python-dotenv>=1.0.0
+
